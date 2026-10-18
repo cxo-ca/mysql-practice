@@ -10,17 +10,17 @@ MySQL 입문 강의를 들으며 SQL 기본 문법과 데이터베이스 개념�
 
 | 순서 | 주제 | 문서 | 상태 |
 |---|---|---|---|
-| 00 | 전체 개요 | docs/00_overview.md | 완료 |
-| 01 | 데이터베이스 개요 | docs/01_database_intro.md | 완료 |
-| 02 | 데이터 CRUD | docs/02_crud.md | 완료 |
-| 03 | 데이터 필터링 | docs/03_filtering.md | 완료 |
-| 04 | 데이터 집계 | docs/04_aggregation.md | 완료 |
-| 05 | 자료형 | docs/05_data_types.md | 완료 |
-| 06 | 관계 만들기 | docs/06_relationship.md | 완료 |
-| 07 | JOIN | docs/07_join.md | 완료 |
-| 08 | 그룹화 분석 | docs/08_grouping_analysis.md | 완료 |
-| 09 | 서브쿼리 | docs/09_subquery.md | 완료 |
-| 10 | 데이터 모델링 | docs/10_modeling.md | 작성 예정 |
+| 00 | 전체 개요 | [00_overview.md](docs/00_overview.md) | 완료 |
+| 01 | 데이터베이스 개요 | [01_database_intro.md](docs/01_database_intro.md) | 완료 |
+| 02 | 데이터 CRUD | [02_crud.md](docs/02_crud.md) | 완료 |
+| 03 | 데이터 필터링 | [03_filtering.md](docs/03_filtering.md) | 완료 |
+| 04 | 데이터 집계 | [04_aggregation.md](docs/04_aggregation.md) | 완료 |
+| 05 | 자료형 | [05_data_types.md](docs/05_data_types.md) | 완료 |
+| 06 | 관계 만들기 | [06_relationship.md](docs/06_relationship.md) | 완료 |
+| 07 | JOIN | [07_join.md](docs/07_join.md) | 완료 |
+| 08 | 그룹화 분석 | [08_grouping_analysis.md](docs/08_grouping_analysis.md) | 완료 |
+| 09 | 서브쿼리 | [09_subquery.md](docs/09_subquery.md) | 완료 |
+| 10 | 데이터 모델링 | [10_modeling.md](docs/10_modeling.md) | 완료 |
 
 ---
 
